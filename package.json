@@ -6,7 +6,7 @@
   "scripts": {
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
-    "test": "mocha \"test/**/*.mjs\""
+    "test": "mocha \"test/**/*.test.js\" --timeout 120000"
   },
   "engines": {
     "node": ">=18"
@@ -24,6 +24,7 @@
     "yaml": "^2.6.1"
   },
   "devDependencies": {
+    "@playwright/test": "^1.65.1",
     "chai": "^6.3.0",
     "mocha": "^12.0.3",
     "supertest": "^7.3.2"
