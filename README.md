@@ -22,7 +22,6 @@ A aplicação oferece seis funcionalidades principais:
 - MongoDB em memória com Mongoose
 - JWT para autenticação
 - Multer para envio de fotos
-- PDFKit para geração de PDFs
 - Swagger UI e OpenAPI
 - Mocha, Chai e Supertest para testes da API
 - Playwright para testes da interface Web
