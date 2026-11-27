@@ -31,7 +31,7 @@ O relatorio apresenta o identificador, titulo, prioridade, severidade, rastreabi
 | --- | --- |
 | ID | DEF-001 |
 | Titulo | Senha composta somente por espacos aceita no cadastro |
-| Testador | Equipe de QA / Teste exploratorio |
+| Testador | Marcus Vinicius |
 | Data e Hora | 27/11/2026, aproximadamente 21:40 (UTC-4) |
 | Resultado Esperado | A API deve rejeitar senha vazia ou composta somente por espacos, respondendo `400` e nao criando a conta. |
 | Resultado Atual | A API criou o usuario com senha formada por seis espacos e respondeu `201` com token e dados do usuario. |
@@ -48,7 +48,7 @@ O relatorio apresenta o identificador, titulo, prioridade, severidade, rastreabi
 | --- | --- |
 | ID | DEF-002 |
 | Titulo | Data impossivel da obra normalizada para uma data valida |
-| Testador | Equipe de QA / Teste exploratorio |
+| Testador | Marcus Vinicius |
 | Data e Hora | 27/11/2026, aproximadamente 21:39 (UTC-4) |
 | Resultado Esperado | Ao receber uma data inexistente no calendario, como `2026-02-30`, a API deve responder `400` e nao registrar a obra. |
 | Resultado Atual | A API respondeu `201` e registrou a obra, normalizando `2026-02-30` para `2026-03-02T00:00:00.000Z`. |
@@ -65,7 +65,7 @@ O relatorio apresenta o identificador, titulo, prioridade, severidade, rastreabi
 | --- | --- |
 | ID | DEF-003 |
 | Titulo | Valor null na data da obra aceita no PATCH e convertido para 1970 |
-| Testador | Equipe de QA / Teste exploratorio |
+| Testador | Marcus Vinicius |
 | Data e Hora | 27/11/2026, aproximadamente 21:39 (UTC-4) |
 | Resultado Esperado | `PATCH /obras/{obraId}` deve rejeitar `dataInicioPrevista: null` com `400`, mantendo o valor anterior da obra. |
 | Resultado Atual | A API respondeu `200` e alterou a data para `1970-01-01T00:00:00.000Z`. |
@@ -82,7 +82,7 @@ O relatorio apresenta o identificador, titulo, prioridade, severidade, rastreabi
 | --- | --- |
 | ID | DEF-004 |
 | Titulo | Quantidade booleana aceita na requisicao de material |
-| Testador | Equipe de QA / Teste exploratorio |
+| Testador | Marcus Vinicius |
 | Data e Hora | 27/11/2026, aproximadamente 21:39 (UTC-4) |
 | Resultado Esperado | A quantidade deve ser numérica e maior que zero. Valor booleano deve ser rejeitado com `400` e nao deve gerar requisicao ou PDF. |
 | Resultado Atual | A API recebeu `true`, converteu para `1`, respondeu `201` e criou a requisicao com PDF. |
@@ -99,7 +99,7 @@ O relatorio apresenta o identificador, titulo, prioridade, severidade, rastreabi
 | --- | --- |
 | ID | DEF-005 |
 | Titulo | Quantidade textual aceita e convertida para numero |
-| Testador | Equipe de QA / Teste exploratorio |
+| Testador | Marcus Vinicius |
 | Data e Hora | 27/11/2026, aproximadamente 21:39 (UTC-4) |
 | Resultado Esperado | A API deve validar o tipo da quantidade e responder `400` para uma string numerica, conforme o esquema da requisicao. |
 | Resultado Atual | A API recebeu `"5"`, converteu para o numero `5`, respondeu `201` e criou a requisicao. |
@@ -116,7 +116,7 @@ O relatorio apresenta o identificador, titulo, prioridade, severidade, rastreabi
 | --- | --- |
 | ID | DEF-006 |
 | Titulo | Data impossivel da requisicao normalizada e aceita |
-| Testador | Equipe de QA / Teste exploratorio |
+| Testador | Marcus Vinicius |
 | Data e Hora | 27/11/2026, aproximadamente 21:39 (UTC-4) |
 | Resultado Esperado | A API deve rejeitar `2026-02-30` com `400`, sem registrar requisicao e sem gerar PDF. |
 | Resultado Atual | A API normalizou `2026-02-30` para `2026-03-02`, respondeu `201`, registrou a requisicao e gerou o PDF. |
